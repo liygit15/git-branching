@@ -4,3 +4,4 @@ def my_function(fname, lname):
 
 my_function("Trenisha", "Goslee")
 print("new things")
+my_function("Ben", "Lisa")
